@@ -1,6 +1,6 @@
-// Coachbook service worker: makes the app open without internet.
+// CM service worker: makes the app open without internet.
 // Pages are fetched network-first (so updates arrive), files cache-first (they have hashed names).
-const CACHE = 'coachbook-v1'
+const CACHE = 'cm-v2'
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', './index.html', './manifest.webmanifest', './icons/apple-touch-icon.png'])))

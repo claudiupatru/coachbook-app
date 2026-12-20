@@ -1,6 +1,6 @@
 {
-  "name": "Coachbook",
-  "short_name": "Coachbook",
+  "name": "CM",
+  "short_name": "CM",
   "description": "Management pentru antrenori personali: clienți, ședințe, programe, plăți.",
   "lang": "ro",
   "start_url": "./",
